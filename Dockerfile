@@ -18,6 +18,7 @@ COPY --from=builder /loki-bin /loki-bin
 COPY --from=builder /etc/nginx /etc/nginx
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY entrypoint.sh /entrypoint.sh
+COPY loki.yaml /etc/loki/local-config.yaml
 
 RUN chmod +x /entrypoint.sh
 
